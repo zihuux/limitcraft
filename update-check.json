@@ -1,0 +1,149 @@
+{
+  "version": "1.0.7",
+  "versionCode": 107,
+  "releaseDate": "2026-10-11",
+  "downloadUrl": "https://github.com/JishnuTheGamer/jtg-craft/releases/download/jtgcraft_v1/Jtg-craft.Setup.1.0.0.exe",
+  "files": [
+    "lib/java-policy.cjs",
+    "lib/update-manager.cjs",
+    "lib/zip-runtime.cjs",
+    "src/index.html",
+    "src/style.css",
+    "src/renderer.js",
+    "src/splash.html",
+    "preload.js",
+    "main.js",
+    "update-check.json"
+  ],
+  "changelog": [
+    {
+      "version": "1.0.7",
+      "versionCode": 107,
+      "date": "2026-10-11",
+      "type": "patch",
+      "title": "Plugins matched to your Minecraft server version",
+      "changes": [
+        "Plugin search and downloads require exact server Minecraft version and Paper-compatible metadata; latest/unfiltered fallbacks removed.",
+        "Server deletion prepares the version list for recreation without restarting the app.",
+        "Auto Java version labels and creation use the same policy as the backend; manual Java remains available.",
+        "Settings operations show a progress popup; RAM and CPU limits follow actual device hardware.",
+        "Verified, staged desktop hot updates with rollback on failure and safe shutdown before relaunch."
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "versionCode": 106,
+      "date": "2026-10-11",
+      "type": "patch",
+      "title": "Premium interface, reliable updates and Java runtime selection",
+      "changes": [
+        "Auto Java version labels and creation use the same policy as the backend; manual Java remains available.",
+        "Settings operations show a progress popup; RAM and CPU limits follow actual device hardware.",
+        "Verified, staged desktop hot updates with rollback on failure and safe shutdown before relaunch."
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "versionCode": 105,
+      "date": "2026-10-05",
+      "type": "patch",
+      "title": "Premium interface, reliable updates and Java runtime selection",
+      "changes": [
+        "Auto Java version labels and creation use the same policy as the backend; manual Java remains available.",
+        "Settings operations show a progress popup; RAM and CPU limits follow actual device hardware.",
+        "Verified, staged desktop hot updates with rollback on failure and safe shutdown before relaunch."
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "versionCode": 104,
+      "date": "2026-10-05",
+      "type": "patch",
+      "title": "Premium interface, reliable updates and Java runtime selection",
+      "changes": [
+        "Shared black/crimson interface, eight saved themes, searchable logs and grouped server properties.",
+        "Exact Java 17/21/25 selection; missing runtimes are installed without substituting an incompatible Java.",
+        "Verified, staged desktop hot updates with rollback on failure and safe shutdown before relaunch."
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "versionCode": 103,
+      "date": "2026-09-07",
+      "type": "patch",
+      "title": "Metadata Auto-Heal & File Manager Multi-Select v1.0.3",
+      "changes": [
+        "Auto-healing for server metadata (.mcmeta.json) preventing 'Server metadata not found' crash",
+        "System-level file protection for .mcmeta.json in File Manager (deletion & renaming locked)",
+        "Select All checkbox in File Manager with automatic preservation of system metadata",
+        "Batch deletion support with confirmation dialog for quick backup cleanups",
+        "Refresh button in File Manager toolbar for instant file list sync"
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "versionCode": 102,
+      "date": "2026-09-06",
+      "type": "patch",
+      "title": "Server Port Fix, File Upload & Archive Extraction v1.0.2",
+      "changes": [
+        "Fixed 'Port 0 is already in use' error with smart regex matching and auto-healing server.properties",
+        "Orphan Java process detection and automated cleanup to prevent port locks",
+        "Fixed File Manager upload TypeError on drag-and-drop using Electron webUtils",
+        "Added native 1-click in-app archive extraction for .zip, .rar, .tar.gz, and .7z archives",
+        "Added server port validation in Properties editor to prevent invalid configurations",
+        "Added graceful shutdown handler preventing world and property corruption"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "versionCode": 101,
+      "date": "2026-09-06",
+      "type": "patch",
+      "title": "ViaVersion & Hot-Patch Update v1.0.1",
+      "changes": [
+        "Fixed ViaVersion, ViaBackwards, ViaRewind and EssentialsX 404 download errors",
+        "Direct Modrinth CDN version resolution for 100% reliable downloads",
+        "GitHub live hot-patch sync on relaunch without reinstalling .exe"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "versionCode": 100,
+      "date": "2026-09-06",
+      "type": "major",
+      "title": "Initial Release v1.0.0",
+      "changes": [
+        "Live Modrinth Plugin Manager with real-time search & 25+ curated catalog",
+        "Multi-Platform Server JAR resolver (Auto Paper/Spigot detection)",
+        "Support for Minecraft 26.2 (Chaos Cubed) & 26.1 (Tiny Takeover)",
+        "Multi-Version Java Manager (Java 25, 21, 17) with auto-detection & manual override",
+        "Direct GitHub Hot-Update engine",
+        "Automated Minecraft Paper server creation and live interactive console",
+        "Advanced File Manager with in-app file editor",
+        "World Manager with zip import/export",
+        "Playit Tunnel Beta integration UI",
+        "Premium dark glassmorphism theme with smooth micro-animations"
+      ]
+    }
+  ],
+  "sourceRef": "v1.0.7",
+  "minimumBinaryVersion": "1.0.0",
+  "sha256": {
+    "lib/java-policy.cjs": "94a4fc36c296de2863de892ae4c65503ae29fc2010f1c06a395d6c172c545cb1",
+    "lib/update-manager.cjs": "efa50f5b87b0bb625642466a58b7ef8616f0861b347eab53c9918ef234ea1104",
+    "lib/zip-runtime.cjs": "f937e476abeaf338f345a48d23ce733dd836823530a0ee0a2eef44ca0d3f2521",
+    "src/index.html": "fa0f95b0a63a74d2a59244b7eb0aa50964407ad4d2889a1a0b9227c032eca2c0",
+    "src/style.css": "0d80c1b2af25484ca14334e6588ac71309eaeac84b14b28422d0444290aa993a",
+    "src/renderer.js": "4e6b62c14aca0e57e93c5a53297271022e6993d233ef2d5d455c6fdd3bc8691f",
+    "src/splash.html": "23b618576f1263b9de0ab4eb3fea08f42289cba78bbe3169a1db1b5b1729fd46",
+    "preload.js": "3838d3b9baa7e2359aa4571dc2d5610a09b678950e44b90c8cc4c914d00740ad",
+    "main.js": "e4778884b54a4ab04c364b6adefa3e3700c51ed7a37d64f97558b3c1327a5d66"
+  },
+  "nativeUpdate": {
+    "version": "1.0.7",
+    "url": "https://github.com/JishnuTheGamer/jtg-craft/releases/download/jtgcraft_v1/Jtg-craft.Setup.1.0.0.exe",
+    "sha256": "5c3a0a146e234523227d1b938d2cc5dd72f87fe46ff1174551a956e61d71e96e",
+    "size": 86330701
+  }
+}
