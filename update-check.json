@@ -2,7 +2,7 @@
   "version": "1.0.7",
   "versionCode": 107,
   "releaseDate": "2026-10-11",
-  "downloadUrl": "https://github.com/JishnuTheGamer/jtg-craft/releases/download/jtgcraft_v1/Jtg-craft.Setup.1.0.0.exe",
+  "downloadUrl": "https://github.com/zihuux/exe/releases/download/exe/LimitCraft.Setup.1.0.7.exe",
   "files": [
     "lib/java-policy.cjs",
     "lib/update-manager.cjs",
@@ -142,7 +142,7 @@
   },
   "nativeUpdate": {
     "version": "1.0.7",
-    "url": "https://github.com/JishnuTheGamer/jtg-craft/releases/download/jtgcraft_v1/Jtg-craft.Setup.1.0.0.exe",
+    "url": "https://github.com/zihuux/exe/releases/download/exe/LimitCraft.Setup.1.0.7.exe",
     "sha256": "5c3a0a146e234523227d1b938d2cc5dd72f87fe46ff1174551a956e61d71e96e",
     "size": 86330701
   }
